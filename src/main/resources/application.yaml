@@ -1,0 +1,11 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: jwt-token
+
+      #security:
+    #user:
+      #name: rahul
+      #password: rahul
+
